@@ -1,0 +1,502 @@
+[
+  {
+    "id": 1,
+    "name": "Cá kho tộ",
+    "group": "Món chính",
+    "description": "Thố đất nâu, khoanh cá ánh màu đường thắng, tiêu đen",
+    "aliases": [],
+    "model": 1,
+    "thumbnail": "/assets/thumbnails/1.webp",
+    "radius": 0.275,
+    "pickable": true,
+    "vegan": false
+  },
+  {
+    "id": 2,
+    "name": "Thịt kho trứng",
+    "group": "Món chính",
+    "description": "Miếng ba chỉ vuông xen lớp mỡ trong, trứng vịt bổ đôi, nước kho màu hổ phách. Biến thể này còn gọi là thịt kho hột vịt",
+    "aliases": [
+      "Thịt kho hột vịt"
+    ],
+    "model": 2,
+    "thumbnail": "/assets/thumbnails/2.webp",
+    "radius": 0.275,
+    "pickable": true,
+    "vegan": false
+  },
+  {
+    "id": 3,
+    "name": "Trứng chiên hành",
+    "group": "Món chính",
+    "description": "Đĩa men lam, trứng vàng gấp nếp, rìa xém nhẹ",
+    "aliases": [],
+    "model": 3,
+    "thumbnail": "/assets/thumbnails/3.webp",
+    "radius": 0.275,
+    "pickable": true,
+    "vegan": false
+  },
+  {
+    "id": 4,
+    "name": "Đậu hũ sốt cà",
+    "group": "Món chính",
+    "description": "Miếng đậu cạnh vàng, sốt đỏ và múi cà chua",
+    "aliases": [
+      "Đậu phụ sốt cà"
+    ],
+    "model": 4,
+    "thumbnail": "/assets/thumbnails/4.webp",
+    "radius": 0.275,
+    "pickable": true,
+    "vegan": true
+  },
+  {
+    "id": 5,
+    "name": "Rau muống luộc",
+    "group": "Rau",
+    "description": "Cọng dài xanh đậm cuộn thành bó, điểm vài ngọn lá",
+    "aliases": [],
+    "model": 5,
+    "thumbnail": "/assets/thumbnails/5.webp",
+    "radius": 0.275,
+    "pickable": true,
+    "vegan": true
+  },
+  {
+    "id": 6,
+    "name": "Cải thìa xào tỏi",
+    "group": "Rau",
+    "description": "Bẹ trắng xanh xếp quạt, lát tỏi vàng",
+    "aliases": [],
+    "model": 6,
+    "thumbnail": "/assets/thumbnails/6.webp",
+    "radius": 0.275,
+    "pickable": true,
+    "vegan": true
+  },
+  {
+    "id": 7,
+    "name": "Dưa leo",
+    "group": "Rau",
+    "description": "Lát cắt xéo xếp gối, ruột nhạt và viền xanh",
+    "aliases": [
+      "Dưa chuột"
+    ],
+    "model": 7,
+    "thumbnail": "/assets/thumbnails/7.webp",
+    "radius": 0.275,
+    "pickable": true,
+    "vegan": true
+  },
+  {
+    "id": 8,
+    "name": "Canh chua cá lóc",
+    "group": "Canh",
+    "description": "Tô sâu, khúc cá có viền da sẫm, thơm, cà chua, bạc hà và đậu bắp cắt khoanh",
+    "aliases": [
+      "Canh chua cá quả"
+    ],
+    "model": 8,
+    "thumbnail": "/assets/thumbnails/8.webp",
+    "radius": 0.29,
+    "pickable": false,
+    "vegan": false
+  },
+  {
+    "id": 9,
+    "name": "Canh cua mồng tơi",
+    "group": "Canh",
+    "description": "Mảng riêu cua đồng nổi trên mồng tơi xanh và lát mướp hương",
+    "aliases": [],
+    "model": 9,
+    "thumbnail": "/assets/thumbnails/9.webp",
+    "radius": 0.29,
+    "pickable": false,
+    "vegan": false
+  },
+  {
+    "id": 10,
+    "name": "Canh bí đỏ đậu phộng nấu chay",
+    "group": "Canh",
+    "description": "Khối bí cam, đậu phộng giã dập và ngò trong tô nước canh rau củ",
+    "aliases": [
+      "Canh bí đỏ nấu lạc"
+    ],
+    "model": 10,
+    "thumbnail": "/assets/thumbnails/10.webp",
+    "radius": 0.29,
+    "pickable": false,
+    "vegan": true
+  },
+  {
+    "id": 11,
+    "name": "Nước mắm tỏi ớt",
+    "group": "Đồ chấm",
+    "description": "Chén nhỏ, màu hổ phách, tỏi ớt nổi trên mặt",
+    "aliases": [],
+    "model": 11,
+    "thumbnail": "/assets/thumbnails/11.webp",
+    "radius": 0.143,
+    "pickable": false,
+    "vegan": false
+  },
+  {
+    "id": 12,
+    "name": "Nước tương",
+    "group": "Đồ chấm",
+    "description": "Chén sứ trắng, mặt nước nâu sẫm có vệt phản sáng",
+    "aliases": [],
+    "model": 12,
+    "thumbnail": "/assets/thumbnails/12.webp",
+    "radius": 0.143,
+    "pickable": false,
+    "vegan": true
+  },
+  {
+    "id": 13,
+    "name": "Ba chỉ rang cháy cạnh",
+    "group": "Món chính",
+    "description": "Lát ba chỉ mỏng có mép nâu xém, phủ hành lá và tiêu",
+    "aliases": [],
+    "model": 13,
+    "thumbnail": "/assets/thumbnails/13.webp",
+    "radius": 0.275,
+    "pickable": true,
+    "vegan": false
+  },
+  {
+    "id": 14,
+    "name": "Đậu phụ rán",
+    "group": "Món chính",
+    "description": "Miếng đậu vuông vàng giòn, một miếng cắt lộ ruột trắng",
+    "aliases": [
+      "Đậu hũ chiên"
+    ],
+    "model": 14,
+    "thumbnail": "/assets/thumbnails/14.webp",
+    "radius": 0.275,
+    "pickable": true,
+    "vegan": true
+  },
+  {
+    "id": 15,
+    "name": "Cá nục kho cà chua",
+    "group": "Món chính",
+    "description": "Cá nhỏ kho nguyên con, xếp song song, có múi cà chua và ớt",
+    "aliases": [],
+    "model": 15,
+    "thumbnail": "/assets/thumbnails/15.webp",
+    "radius": 0.275,
+    "pickable": true,
+    "vegan": false
+  },
+  {
+    "id": 16,
+    "name": "Thịt ba chỉ luộc",
+    "group": "Món chính",
+    "description": "Lát thịt chín màu sáng, thấy rõ lớp bì, mỡ và nạc",
+    "aliases": [
+      "Thịt heo luộc"
+    ],
+    "model": 16,
+    "thumbnail": "/assets/thumbnails/16.webp",
+    "radius": 0.275,
+    "pickable": true,
+    "vegan": false
+  },
+  {
+    "id": 17,
+    "name": "Gà kho sả ớt",
+    "group": "Món chính",
+    "description": "Khúc gà áo nước kho nâu, sả băm vàng nhạt và lát ớt đỏ",
+    "aliases": [],
+    "model": 17,
+    "thumbnail": "/assets/thumbnails/17.webp",
+    "radius": 0.275,
+    "pickable": true,
+    "vegan": false
+  },
+  {
+    "id": 18,
+    "name": "Tôm rim",
+    "group": "Món chính",
+    "description": "Tôm cong vỏ đỏ cam, phủ lớp nước rim sánh",
+    "aliases": [],
+    "model": 18,
+    "thumbnail": "/assets/thumbnails/18.webp",
+    "radius": 0.275,
+    "pickable": true,
+    "vegan": false
+  },
+  {
+    "id": 19,
+    "name": "Gà luộc",
+    "group": "Món chính",
+    "description": "Miếng gà da vàng chặt vừa ăn, rắc lá chanh thái chỉ",
+    "aliases": [],
+    "model": 19,
+    "thumbnail": "/assets/thumbnails/19.webp",
+    "radius": 0.275,
+    "pickable": true,
+    "vegan": false
+  },
+  {
+    "id": 20,
+    "name": "Nem rán (chả giò)",
+    "group": "Món chính",
+    "description": "Cuốn vỏ vàng giòn, một cuốn cắt chéo lộ nhân thịt, miến và mộc nhĩ",
+    "aliases": [
+      "Chả giò"
+    ],
+    "model": 20,
+    "thumbnail": "/assets/thumbnails/20.webp",
+    "radius": 0.275,
+    "pickable": true,
+    "vegan": false
+  },
+  {
+    "id": 21,
+    "name": "Giò lụa (chả lụa)",
+    "group": "Món chính",
+    "description": "Khoanh giò trắng hồng có lỗ khí nhỏ, cắt miếng hình quạt",
+    "aliases": [
+      "Chả lụa"
+    ],
+    "model": 21,
+    "thumbnail": "/assets/thumbnails/21.webp",
+    "radius": 0.275,
+    "pickable": true,
+    "vegan": false
+  },
+  {
+    "id": 22,
+    "name": "Thịt đông",
+    "group": "Món chính",
+    "description": "Khối thạch nước thịt trong nhạt, thấy miếng chân giò và mộc nhĩ",
+    "aliases": [],
+    "model": 22,
+    "thumbnail": "/assets/thumbnails/22.webp",
+    "radius": 0.275,
+    "pickable": true,
+    "vegan": false
+  },
+  {
+    "id": 23,
+    "name": "Thịt heo ngâm nước mắm",
+    "group": "Món chính",
+    "description": "Lát thịt mỏng có viền mỡ trong, mặt thịt phớt màu hổ phách",
+    "aliases": [],
+    "model": 23,
+    "thumbnail": "/assets/thumbnails/23.webp",
+    "radius": 0.275,
+    "pickable": true,
+    "vegan": false
+  },
+  {
+    "id": 24,
+    "name": "Bắp cải luộc",
+    "group": "Rau",
+    "description": "Lá cuộn mềm màu xanh nhạt, cuống trắng xếp thành bó",
+    "aliases": [],
+    "model": 24,
+    "thumbnail": "/assets/thumbnails/24.webp",
+    "radius": 0.275,
+    "pickable": true,
+    "vegan": true
+  },
+  {
+    "id": 25,
+    "name": "Rau củ luộc",
+    "group": "Rau",
+    "description": "Đĩa đậu bắp nguyên trái, cà rốt cắt khúc và bông cải",
+    "aliases": [],
+    "model": 25,
+    "thumbnail": "/assets/thumbnails/25.webp",
+    "radius": 0.275,
+    "pickable": true,
+    "vegan": true
+  },
+  {
+    "id": 26,
+    "name": "Rau lang luộc",
+    "group": "Rau",
+    "description": "Ngọn khoai lang xanh sẫm, lá bản lớn, cọng mềm",
+    "aliases": [],
+    "model": 26,
+    "thumbnail": "/assets/thumbnails/26.webp",
+    "radius": 0.275,
+    "pickable": true,
+    "vegan": true
+  },
+  {
+    "id": 27,
+    "name": "Canh hến nấu bầu",
+    "group": "Canh",
+    "description": "Nước canh nhạt, bầu thái sợi hoặc lát mỏng, ruột hến nhỏ và hành",
+    "aliases": [],
+    "model": 27,
+    "thumbnail": "/assets/thumbnails/27.webp",
+    "radius": 0.29,
+    "pickable": false,
+    "vegan": false
+  },
+  {
+    "id": 28,
+    "name": "Canh cải nấu tôm",
+    "group": "Canh",
+    "description": "Cải xanh cắt khúc, tôm hồng và nước canh trong",
+    "aliases": [],
+    "model": 28,
+    "thumbnail": "/assets/thumbnails/28.webp",
+    "radius": 0.29,
+    "pickable": false,
+    "vegan": false
+  },
+  {
+    "id": 29,
+    "name": "Canh khổ qua nhồi thịt",
+    "group": "Canh",
+    "description": "Khoanh khổ qua xanh có rìa gợn và nhân thịt nằm giữa",
+    "aliases": [
+      "Canh mướp đắng nhồi thịt"
+    ],
+    "model": 29,
+    "thumbnail": "/assets/thumbnails/29.webp",
+    "radius": 0.29,
+    "pickable": false,
+    "vegan": false
+  },
+  {
+    "id": 30,
+    "name": "Canh sấu thịt nạc",
+    "group": "Canh",
+    "description": "Quả sấu xanh rêu, miếng thịt nạc mỏng, cà chua và hành trong tô canh",
+    "aliases": [],
+    "model": 30,
+    "thumbnail": "/assets/thumbnails/30.webp",
+    "radius": 0.29,
+    "pickable": false,
+    "vegan": false
+  },
+  {
+    "id": 31,
+    "name": "Canh măng móng giò",
+    "group": "Canh",
+    "description": "Măng khô nâu vàng, miếng móng giò và vài cọng hành",
+    "aliases": [],
+    "model": 31,
+    "thumbnail": "/assets/thumbnails/31.webp",
+    "radius": 0.29,
+    "pickable": false,
+    "vegan": false
+  },
+  {
+    "id": 32,
+    "name": "Cà pháo muối",
+    "group": "Ăn kèm",
+    "description": "Cà nhỏ tròn màu trắng ngà, vài quả chẻ đôi, điểm ớt",
+    "aliases": [],
+    "model": 32,
+    "thumbnail": "/assets/thumbnails/32.webp",
+    "radius": 0.185,
+    "pickable": true,
+    "vegan": true
+  },
+  {
+    "id": 33,
+    "name": "Dưa món",
+    "group": "Ăn kèm",
+    "description": "Củ cải, đu đủ và cà rốt cắt lượn sóng trong chén nhỏ",
+    "aliases": [],
+    "model": 33,
+    "thumbnail": "/assets/thumbnails/33.webp",
+    "radius": 0.185,
+    "pickable": true,
+    "vegan": false
+  },
+  {
+    "id": 34,
+    "name": "Củ kiệu tôm khô",
+    "group": "Ăn kèm",
+    "description": "Củ kiệu trắng thon và vài con tôm khô cam đỏ",
+    "aliases": [],
+    "model": 34,
+    "thumbnail": "/assets/thumbnails/34.webp",
+    "radius": 0.185,
+    "pickable": true,
+    "vegan": false
+  },
+  {
+    "id": 35,
+    "name": "Dưa hành",
+    "group": "Ăn kèm",
+    "description": "Củ hành muối tròn, trắng trong hoặc phớt tím",
+    "aliases": [],
+    "model": 35,
+    "thumbnail": "/assets/thumbnails/35.webp",
+    "radius": 0.185,
+    "pickable": true,
+    "vegan": true
+  },
+  {
+    "id": 36,
+    "name": "Mắm ruốc Huế",
+    "group": "Đồ chấm",
+    "description": "Chén nhỏ, mắm sệt màu nâu tím, dùng biến thể pha với ớt",
+    "aliases": [],
+    "model": 36,
+    "thumbnail": "/assets/thumbnails/36.webp",
+    "radius": 0.143,
+    "pickable": false,
+    "vegan": false
+  },
+  {
+    "id": 37,
+    "name": "Kho quẹt",
+    "group": "Đồ chấm",
+    "description": "Thố nhỏ, nước mắm kho sánh sẫm, tóp mỡ, tiêu và tôm khô",
+    "aliases": [],
+    "model": 37,
+    "thumbnail": "/assets/thumbnails/37.webp",
+    "radius": 0.143,
+    "pickable": false,
+    "vegan": false
+  },
+  {
+    "id": 38,
+    "name": "Nước mắm trứng dằm",
+    "group": "Đồ chấm",
+    "description": "Chén nước mắm màu nâu trong có lòng đỏ và vụn lòng trắng trứng luộc",
+    "aliases": [],
+    "model": 38,
+    "thumbnail": "/assets/thumbnails/38.webp",
+    "radius": 0.143,
+    "pickable": false,
+    "vegan": false
+  },
+  {
+    "id": 39,
+    "name": "Bánh chưng",
+    "group": "Bánh",
+    "description": "Bánh vuông, nếp xanh nhạt, mặt cắt lộ đậu vàng và nhân thịt",
+    "aliases": [],
+    "model": 39,
+    "thumbnail": "/assets/thumbnails/39.webp",
+    "radius": 0.275,
+    "pickable": true,
+    "vegan": false
+  },
+  {
+    "id": 40,
+    "name": "Bánh tét nhân mặn",
+    "group": "Bánh",
+    "description": "Khoanh bánh tròn, vành nếp xanh nhạt, lõi đậu xanh và ba chỉ",
+    "aliases": [],
+    "model": 40,
+    "thumbnail": "/assets/thumbnails/40.webp",
+    "radius": 0.275,
+    "pickable": true,
+    "vegan": false
+  }
+]
